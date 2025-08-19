@@ -1,0 +1,25 @@
+{
+  "name": "lembretes",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@wppconnect-team/wppconnect": "^1.37.3",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "googleapis": "^154.1.0",
+    "node-cron": "^4.2.1",
+    "open": "^10.2.0"
+  },
+  "devDependencies": {
+    "jest": "^30.0.5"
+  }
+}
