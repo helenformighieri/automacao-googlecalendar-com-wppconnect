@@ -91,6 +91,11 @@ Este projeto segue o fluxo Gitflow:
 - Branch de desenvolvimento: `develop`
 - Use os comandos do Gitflow para features, releases e hotfixes
 
+## Opções de deploy gratuito
+- Cloud AWS, Google, Azure no free tier.
+- Railway
+- Render
+
 ## Observações
 - Os tokens de autenticação são salvos em `tokens.json` (não versionado)
 - Para consumir a API do Google Calendar, o usuário deve autenticar via navegador na primeira execução (rota `/`).
