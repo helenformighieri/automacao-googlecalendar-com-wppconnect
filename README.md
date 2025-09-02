@@ -56,6 +56,34 @@ GOOGLE_REDIRECT=http://localhost:3000/oauth2callback
 - Acesse `http://localhost:3000` para autenticar com o Google.
 - Use as rotas `/testar-wpp` e `/testar-semana` para testar o envio manual.
 
+## Rodar automaticamente ao ligar o PC (Windows)
+
+Você pode configurar para que a aplicação rode todos os dias automaticamente ao iniciar o computador:
+
+### Usando o Agendador de Tarefas do Windows
+
+1. Abra o Agendador de Tarefas (Task Scheduler).
+2. Crie uma nova tarefa.
+3. Configure para iniciar "Ao iniciar o computador" ou "Ao fazer login".
+4. Na ação, coloque para executar o Node.js com o caminho do seu projeto:
+  - **Programa/script:** `C:\Program Files\nodejs\node.exe`
+  - **Argumentos:** `C:\projetos\Lembretes\index.js`
+5. Salve e teste.
+
+### Usando PM2 (mantém rodando em background)
+
+1. Instale o PM2 globalmente:
+  ```bash
+  npm install -g pm2
+  ```
+2. Inicie o app com PM2:
+  ```bash
+  pm2 start index.js --name lembretes
+  pm2 save
+  pm2 startup
+  ```
+Assim, o PM2 inicia o app automaticamente ao ligar o PC.
+
 ## Gitflow
 
 Este projeto segue o fluxo Gitflow:
